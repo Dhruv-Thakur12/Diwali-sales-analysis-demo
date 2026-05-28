@@ -1,0 +1,1657 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.26.0109.0333                               -->
+<workbook original-version='18.1' source-build='2025.3.2 (20253.26.0109.0333)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location id='Book1_17701305802310' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Cleaned_Diwali_Sales' inline='true' name='federated.14vn17c1upa8qt16p39te1sp4dc1' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Cleaned_Diwali_Sales' name='textscan.1k79thq1e8tsdl143tq6h1rl8jm9'>
+            <connection class='textscan' directory='C:/Users/LENOVO/Desktop/projects/DiwaliSales.py' filename='Cleaned_Diwali_Sales.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1k79thq1e8tsdl143tq6h1rl8jm9' name='Cleaned_Diwali_Sales.csv' table='[Cleaned_Diwali_Sales#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='User_ID' ordinal='0' />
+            <column datatype='string' name='Cust_name' ordinal='1' />
+            <column datatype='string' name='Product_ID' ordinal='2' />
+            <column datatype='string' name='Gender' ordinal='3' />
+            <column datatype='string' name='Age Group' ordinal='4' />
+            <column datatype='integer' name='Age' ordinal='5' />
+            <column datatype='integer' name='Marital_Status' ordinal='6' />
+            <column datatype='string' name='State' ordinal='7' />
+            <column datatype='string' name='Zone' ordinal='8' />
+            <column datatype='string' name='Occupation' ordinal='9' />
+            <column datatype='string' name='Product_Category' ordinal='10' />
+            <column datatype='integer' name='Orders' ordinal='11' />
+            <column datatype='integer' name='Amount' ordinal='12' />
+            <column datatype='real' name='Avgorder_Amount' ordinal='13' />
+            <column datatype='string' name='Customer_Type' ordinal='14' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>User_ID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[User_ID]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>User_ID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cust_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Cust_name]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Cust_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product_ID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Product_ID]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Product_ID</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age Group</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Age Group]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Age Group</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Age]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Age</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Marital_Status</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Marital_Status]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Marital_Status</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Zone</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Zone]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Zone</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Occupation</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Occupation]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Occupation</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product_Category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Product_Category]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Product_Category</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Orders</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Orders]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Orders</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Amount</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Amount]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Amount</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Avgorder_Amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Avgorder_Amount]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Avgorder_Amount</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer_Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Customer_Type]</local-name>
+            <parent-name>[Cleaned_Diwali_Sales.csv]</parent-name>
+            <remote-alias>Customer_Type</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Avgorder Amount' datatype='real' name='[Avgorder_Amount]' role='measure' type='quantitative' />
+      <column caption='Total Customers' datatype='integer' name='[Calculation_1585805826592768]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD([User_ID])' />
+      </column>
+      <column caption='Total customers' datatype='integer' name='[Calculation_1585805830103041]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNTD([User_ID])' />
+      </column>
+      <column caption='Total Orders' datatype='integer' name='[Calculation_1585805834944514]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([Orders])' />
+      </column>
+      <column caption='Cust name' datatype='string' name='[Cust_name]' role='dimension' type='nominal' />
+      <column caption='Customer Type' datatype='string' name='[Customer_Type]' role='dimension' type='nominal' />
+      <column caption='Marital Status' datatype='integer' name='[Marital_Status]' role='measure' type='quantitative' />
+      <column caption='Product Category' datatype='string' name='[Product_Category]' role='dimension' type='nominal' />
+      <column caption='Product ID' datatype='string' name='[Product_ID]' role='dimension' type='nominal' />
+      <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='User ID' datatype='integer' name='[User_ID]' role='dimension' type='ordinal' />
+      <column caption='Cleaned_Diwali_Sales.csv' datatype='table' name='[__tableau_internal_object_id__].[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]' role='measure' type='quantitative' />
+      <column-instance column='[Customer_Type]' derivation='None' name='[none:Customer_Type:nk]' pivot='key' type='nominal' />
+      <group caption='Action (State)' hidden='true' name='[Action (State)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[State]' />
+        </groupfilter>
+      </group>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/LENOVO/AppData/Local/Temp/TableauTemp/#TableauTemp_1hdfyiy153salu16ejb3s0hoibgu.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='02/03/2026 02:01:04 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>User_ID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[User_ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>User_ID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2883</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Cust_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Cust_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Cust_name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1816</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product_ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product_ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product_ID</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2006</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gender</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Age Group</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Age Group]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Age Group</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Age</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>98</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Marital_Status</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Marital_Status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Marital_Status</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>16</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Zone</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Zone]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Zone</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Occupation</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Occupation]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Occupation</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product_Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product_Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product_Category</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Orders</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Orders]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Orders</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Amount</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Amount</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3963</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Avgorder_Amount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Avgorder_Amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Avgorder_Amount</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5205</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer_Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer_Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer_Type</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Cleaned_Diwali_Sales.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Customer_Type:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;High Spender&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Medium Spemder&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Low Spender&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Cleaned_Diwali_Sales.csv' id='Cleaned_Diwali_Sales.csv_E20EED3C890447C5AF301E28BB206AB4'>
+            <properties context=''>
+              <relation connection='textscan.1k79thq1e8tsdl143tq6h1rl8jm9' name='Cleaned_Diwali_Sales.csv' table='[Cleaned_Diwali_Sales#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='User_ID' ordinal='0' />
+                  <column datatype='string' name='Cust_name' ordinal='1' />
+                  <column datatype='string' name='Product_ID' ordinal='2' />
+                  <column datatype='string' name='Gender' ordinal='3' />
+                  <column datatype='string' name='Age Group' ordinal='4' />
+                  <column datatype='integer' name='Age' ordinal='5' />
+                  <column datatype='integer' name='Marital_Status' ordinal='6' />
+                  <column datatype='string' name='State' ordinal='7' />
+                  <column datatype='string' name='Zone' ordinal='8' />
+                  <column datatype='string' name='Occupation' ordinal='9' />
+                  <column datatype='string' name='Product_Category' ordinal='10' />
+                  <column datatype='integer' name='Orders' ordinal='11' />
+                  <column datatype='integer' name='Amount' ordinal='12' />
+                  <column datatype='real' name='Avgorder_Amount' ordinal='13' />
+                  <column datatype='string' name='Customer_Type' ordinal='14' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <action caption='Filter 1 (generated)' name='[Action1_676C8B1DE8474821BD40DA37DA7A86C4]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Regional Dashbord' type='sheet' worksheet='State vice Sales' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Regional Dashbord' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Age Group  Sales'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column datatype='string' name='[Age Group]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Amount]' role='measure' type='quantitative' />
+            <column-instance column='[Age Group]' derivation='None' name='[none:Age Group:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='display' field='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Age Group:nk]' value='true' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='size' value='1.7471270561218262' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]</rows>
+        <cols>[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Age Group:nk]</cols>
+      </table>
+      <simple-id uuid='{BA88CC49-BB32-41D8-B618-27D95E883109}' />
+    </worksheet>
+    <worksheet name='Catogary'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column caption='Product Category' datatype='string' name='[Product_Category]' role='dimension' type='nominal' />
+            <column-instance column='[Product_Category]' derivation='None' name='[none:Product_Category:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Product_Category:nk]</cols>
+      </table>
+      <simple-id uuid='{82C9A535-18C8-4396-AA28-D21A2685F656}' />
+    </worksheet>
+    <worksheet name='Gender vs Sales'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column datatype='integer' name='[Amount]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Amount]' derivation='Sum' name='[pcto:sum:Amount:qk:2]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Gender:nk]' ordering-type='Field' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Gender:nk]' />
+              <wedge-size column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[pcto:sum:Amount:qk:2]' />
+              <size column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[pcto:sum:Amount:qk:2]' />
+              <text column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Gender:nk]' />
+              <text column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.2853591442108154' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#ffffff' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{702B02BD-50F2-41B9-964F-7593A0758F3D}' />
+    </worksheet>
+    <worksheet name='Occupation vice Sales'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column datatype='integer' name='[Amount]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Occupation]' role='dimension' type='nominal' />
+            <column-instance column='[Occupation]' derivation='None' name='[none:Occupation:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Occupation:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]</rows>
+        <cols>[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Occupation:nk]</cols>
+      </table>
+      <simple-id uuid='{A1BE5824-297F-4E3D-841B-5DBD349A5E56}' />
+    </worksheet>
+    <worksheet name='Product Catogary Sales'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column datatype='integer' name='[Amount]' role='measure' type='quantitative' />
+            <column caption='Product Category' datatype='string' name='[Product_Category]' role='dimension' type='nominal' />
+            <column-instance column='[Product_Category]' derivation='None' name='[none:Product_Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='on' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <size column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' />
+              <color column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' />
+              <text column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Product_Category:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{BE0F29B8-012B-46B2-B262-99E8984DAC2E}' />
+    </worksheet>
+    <worksheet name='Sheet 9'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column datatype='integer' name='[Amount]' role='measure' type='quantitative' />
+            <column caption='Customer Type' datatype='string' name='[Customer_Type]' role='dimension' type='nominal' />
+            <column-instance column='[Customer_Type]' derivation='None' name='[none:Customer_Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Amount]' derivation='Sum' name='[pcto:sum:Amount:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Customer_Type:nk]' />
+              <wedge-size column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' />
+              <size column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' />
+              <text column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[pcto:sum:Amount:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{CBE6EC79-581E-48D4-873E-10AB0F49CBFC}' />
+    </worksheet>
+    <worksheet name='State vice Sales'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column datatype='integer' name='[Amount]' role='measure' type='quantitative' />
+            <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[State]' derivation='None' name='[none:State:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.14vn17c1upa8qt16p39te1sp4dc1].[Longitude (generated)]' field-type='quantitative' max='10383664.212030776' min='7314087.0702595972' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.14vn17c1upa8qt16p39te1sp4dc1].[Latitude (generated)]' field-type='quantitative' max='4449138.9712243946' min='800294.32158734417' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <lod column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:State:nk]' />
+              <color column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' />
+              <geometry column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.14vn17c1upa8qt16p39te1sp4dc1].[Latitude (generated)]</rows>
+        <cols>[federated.14vn17c1upa8qt16p39te1sp4dc1].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{D45D7EF7-C3A7-411E-9FBE-70ACC1E9A29A}' />
+    </worksheet>
+    <worksheet name='Top 10 Customer'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column datatype='integer' name='[Amount]' role='measure' type='quantitative' />
+            <column caption='Cust name' datatype='string' name='[Cust_name]' role='dimension' type='nominal' />
+            <column-instance column='[Cust_name]' derivation='None' name='[none:Cust_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Cust_name:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([Amount])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:Cust_name:nk]' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-manual-selection-is-empty='true' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Cust_name:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' shelf='columns' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Cust_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]</rows>
+        <cols>[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Cust_name:nk]</cols>
+      </table>
+      <simple-id uuid='{1E4E4D92-EB80-4483-9FA1-574F1F0E0B29}' />
+    </worksheet>
+    <worksheet name='Total Customers'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column caption='Total customers' datatype='integer' name='[Calculation_1585805830103041]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNTD([User_ID])' />
+            </column>
+            <column caption='User ID' datatype='integer' name='[User_ID]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_1585805830103041]' derivation='User' name='[usr:Calculation_1585805830103041:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#dfedeb' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[usr:Calculation_1585805830103041:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>&lt;</run>
+                <run>[federated.14vn17c1upa8qt16p39te1sp4dc1].[usr:Calculation_1585805830103041:qk]</run>
+                <run>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='left' />
+                <format attr='vertical-align' value='bottom' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{ED10EFEC-45FA-4E3D-903E-02CEB0C95BE9}' />
+    </worksheet>
+    <worksheet name='Total Sales '>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column datatype='integer' name='[Amount]' role='measure' type='quantitative' />
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' value='c&quot;₹ &quot;#,##0.00;&quot;₹ &quot;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Amount:&#9;</run>
+                <run fontsize='20'><![CDATA[<[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{2232074B-25E8-4759-ADD0-0FD179054A70}' />
+    </worksheet>
+    <worksheet name='Total orders'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column caption='Total Orders' datatype='integer' name='[Calculation_1585805834944514]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([Orders])' />
+            </column>
+            <column datatype='integer' name='[Orders]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1585805834944514]' derivation='User' name='[usr:Calculation_1585805834944514:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[usr:Calculation_1585805834944514:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='left' />
+                <format attr='vertical-align' value='bottom' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{F5A63940-FE68-434F-85BF-DCFA09C37A87}' />
+    </worksheet>
+    <worksheet name='Zone vice Sales'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Cleaned_Diwali_Sales' name='federated.14vn17c1upa8qt16p39te1sp4dc1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14vn17c1upa8qt16p39te1sp4dc1'>
+            <column datatype='integer' name='[Amount]' role='measure' type='quantitative' />
+            <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column datatype='string' name='[Zone]' role='dimension' type='nominal' />
+            <column-instance column='[Zone]' derivation='None' name='[none:Zone:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[Action (State)]'>
+            <groupfilter function='level-members' level='[State]' user:ui-action-filter='[Action1_676C8B1DE8474821BD40DA37DA7A86C4]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.14vn17c1upa8qt16p39te1sp4dc1].[Action (State)]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Zone:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]</rows>
+        <cols>[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Zone:nk]</cols>
+      </table>
+      <simple-id uuid='{E4429C04-1F81-4C41-8E5A-2A38A1D0CAF5}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Regional Dashbord'>
+      <style />
+      <size maxheight='800' maxwidth='1200' minheight='560' minwidth='420' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='9' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='12' param='vert' type-v2='layout-flow' w='98666' x='667' y='1000'>
+            <zone h='6250' id='13' type-v2='title' w='98666' x='667' y='1000'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='91750' id='10' type-v2='layout-basic' w='98666' x='667' y='7250' />
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='84250' id='3' name='State vice Sales' w='42083' x='1167' y='12500' />
+        <zone h='83875' id='5' name='Zone vice Sales' w='47167' x='49833' y='13000' />
+        <zone h='7625' id='8' name='State vice Sales' pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' type-v2='color' w='13750' x='28667' y='7000' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='750' minheight='750' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='15' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='14' param='vert' type-v2='layout-flow' w='98666' x='667' y='1000'>
+                <zone h='6250' id='13' type-v2='title' w='98666' x='667' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='84250' id='3' is-fixed='true' name='State vice Sales' w='42083' x='1167' y='12500'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='7625' id='8' name='State vice Sales' pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' type-v2='color' w='13750' x='28667' y='7000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='83875' id='5' is-fixed='true' name='Zone vice Sales' w='47167' x='49833' y='13000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{C41F3375-1B9B-4366-B774-6E6EDAC2A618}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Sales Overview Dashboard'>
+      <style />
+      <size maxheight='800' maxwidth='1200' minheight='560' minwidth='420' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='7' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='12' param='vert' type-v2='layout-flow' w='98666' x='667' y='1000'>
+            <zone h='6250' id='13' type-v2='title' w='98666' x='667' y='1000'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='91750' id='10' param='vert' type-v2='layout-flow' w='98666' x='667' y='7250'>
+              <zone h='91750' id='8' type-v2='layout-basic' w='98666' x='667' y='7250' />
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='56625' id='6' name='Age Group  Sales' w='41833' x='54167' y='39750' />
+        <zone h='14625' id='14' name='Total Sales ' w='23250' x='2750' y='9875' />
+        <zone h='56250' id='15' name='Gender vs Sales' w='42917' x='6250' y='39750' />
+        <zone h='9250' id='16' name='Gender vs Sales' pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Gender:nk]' type-v2='color' w='11667' x='40250' y='40500' />
+        <zone h='5375' id='17' name='Gender vs Sales' pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[pcto:sum:Amount:qk:2]' type-v2='size' w='11667' x='27333' y='42000' />
+        <zone h='13500' id='18' name='Total Customers' w='26667' x='34000' y='8625' />
+        <zone h='15000' id='19' name='Total orders' w='24750' x='65833' y='9125' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1150' minheight='1150' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='21' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='20' param='vert' type-v2='layout-flow' w='98666' x='667' y='1000'>
+                <zone h='6250' id='13' type-v2='title' w='98666' x='667' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='108' h='13500' id='18' is-fixed='true' name='Total Customers' w='26667' x='34000' y='8625'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='120' h='15000' id='19' is-fixed='true' name='Total orders' w='24750' x='65833' y='9125'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='117' h='14625' id='14' is-fixed='true' name='Total Sales ' w='23250' x='2750' y='9875'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='56250' id='15' is-fixed='true' name='Gender vs Sales' w='42917' x='6250' y='39750'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9250' id='16' name='Gender vs Sales' pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Gender:nk]' type-v2='color' w='11667' x='40250' y='40500'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5375' id='17' name='Gender vs Sales' pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[pcto:sum:Amount:qk:2]' type-v2='size' w='11667' x='27333' y='42000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='56625' id='6' is-fixed='true' name='Age Group  Sales' w='41833' x='54167' y='39750'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{DEB6E1ED-7BE6-406D-AF59-9AF5FD84FB55}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='37'>
+    <window class='worksheet' name='Age Group  Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{0028B4A5-CB08-478B-B193-0714DCA31EEB}' />
+    </window>
+    <window class='worksheet' name='Gender vs Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='38'>
+            <card type='columns' />
+          </strip>
+          <strip size='38'>
+            <card type='rows' />
+          </strip>
+          <strip size='38'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Gender:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[pcto:sum:Amount:qk:2]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{3E6F632B-A51B-4591-861A-DA56237EDF84}' />
+    </window>
+    <window class='worksheet' name='Total Sales '>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='38'>
+            <card type='columns' />
+          </strip>
+          <strip size='38'>
+            <card type='rows' />
+          </strip>
+          <strip size='38'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2DEAE3BC-CAF8-41E5-A269-B8A794EEB8E8}' />
+    </window>
+    <window class='worksheet' name='State vice Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='200'>
+            <card pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8E3B71B3-BEA4-4B23-97A3-554B5F5A5EF9}' />
+    </window>
+    <window class='worksheet' name='Zone vice Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='38'>
+            <card type='columns' />
+          </strip>
+          <strip size='38'>
+            <card type='rows' />
+          </strip>
+          <strip size='38'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Zone:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{80B7754B-E23E-4CD4-AD29-E1802671B6F0}' />
+    </window>
+    <window class='worksheet' name='Product Catogary Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='200'>
+            <card pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{72DCE3CD-91FF-43A0-AD9D-3CF80C82AE63}' />
+    </window>
+    <window class='worksheet' name='Occupation vice Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BCB07D14-4025-4444-8CD1-E44F1C9C3D4A}' />
+    </window>
+    <window class='worksheet' name='Top 10 Customer'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1469FEBC-C04D-45CF-BAE1-8C8E3EFA5953}' />
+    </window>
+    <window class='worksheet' name='Sheet 9'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='37'>
+            <card type='columns' />
+          </strip>
+          <strip size='37'>
+            <card type='rows' />
+          </strip>
+          <strip size='37'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='200'>
+            <card pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[none:Customer_Type:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.14vn17c1upa8qt16p39te1sp4dc1].[sum:Amount:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BFC1A2B7-C7EC-4820-B8B1-F4E9AC48DDA1}' />
+    </window>
+    <window class='dashboard' name='Regional Dashbord'>
+      <viewpoints>
+        <viewpoint name='State vice Sales'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Zone vice Sales'>
+          <zoom type='entire-view' />
+          <floating-toolbar-visibility value='2' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{0B32326C-2B93-4041-B113-E416DD4A21F4}' />
+    </window>
+    <window class='dashboard' name='Sales Overview Dashboard'>
+      <viewpoints>
+        <viewpoint name='Age Group  Sales'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Gender vs Sales'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total Customers'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='Total Sales ' />
+        <viewpoint name='Total orders'>
+          <zoom type='fit-width' />
+        </viewpoint>
+      </viewpoints>
+      <active id='8' />
+      <simple-id uuid='{E50557AE-BCCD-45C8-9CBF-5CDACD755D39}' />
+    </window>
+    <window class='worksheet' name='Total Customers'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{74482091-AF0A-4DD4-B517-1BB4E8AF1260}' />
+    </window>
+    <window class='worksheet' name='Total orders'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{38DF6AAB-BE2D-455B-A0EB-5733E01147C7}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Catogary'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5102AB3F-A7E4-4878-A968-149E486D7FEB}' />
+    </window>
+  </windows>
+</workbook>
